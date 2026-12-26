@@ -7,7 +7,7 @@
 <div align="center">
 <pre>
    /\_/\
-  ( o.o )
+   ( o.o )
    > ^ <
 </pre>
 </div>
