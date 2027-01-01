@@ -1,4 +1,4 @@
-<h1 align="center">hi, i'm kurui ♡</h1>
+<h1 align="center">hi, i'm juniper ♡</h1>
 
 <p align="center">
   <code>a lazy catgirl living inside a computer</code>
